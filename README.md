@@ -31,7 +31,7 @@ After that, starting the app takes 2 minutes.
 ## Table of Contents
 
 1. [What TaskFlow is made of](#what-taskflow-is-made-of)
-2. [Install the Programs](#install-the-program)
+2. [Install the Programs](#install-the-programs)
 3. [Put the project in the right place](#put-the-project-in-the-right-place)
 4. [Tell the Project where the Database is](#tell-the-project-where-the-databse-is)
 5. [Start the Backend (Window 1)](#start-the-backend-window-1)
