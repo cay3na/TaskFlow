@@ -28,25 +28,25 @@ After that, starting the app takes 2 minutes.
 
 ---
 
-Contents
+## Table of Contents
 
 [What TaskFlow is made of]
-[Install the programs (5 installs)]
+[Install the Programs]
 [Put the project in the right place]
-[Tell the project where the database is]
-[Start the backend (the "backend")]
-[Start the frontend (the "website")]
-[Use the app]
-[Stop it, and start it again another day]
+[Tell the Project where the Database is]
+[Start the Backend (Window 1)]
+[Start the Frontend (Window 2)]
+[Use the App]
+[Stop it and Start it again another day]
 [Look inside the database (optional)]
-[Run the checks (tests) (optional)]
-[Start over with an empty database]
+[Run the Checks (Tests) (Optional)]
+[Start over with an empty Database]
 [Safety notes]
 [Every command in one place]
 
 ---
 
-What TaskFlow is made of
+## What TaskFlow is made of
 ```
   TaskFlow\                       <- the main folder
     TaskFlow.API\                 <- BACKEND, C# and .NET 8
@@ -77,7 +77,7 @@ register, log in, create projects, add tasks, move tasks between To Do / In Prog
 
 ---
 
-Install the Programs
+## Install the Programs
 
 Keep at least 10 GB of free disk space.
 
@@ -143,7 +143,7 @@ Download: `https://aka.ms/ssmsfullsetup`
 
 ---
 
-Put the project in the right place
+## Put the project in the right place
 
 Create a folder, for example:
 
@@ -156,7 +156,7 @@ You must see exactly two folders:  `TaskFlow.API`  and  `taskflow-client` .
 
 ---
 
-Tell the Project where the Database is
+## Tell the Project where the Database is
 
 Open this file with Notepad:
 `C:\Projects\TaskFlow\TaskFlow.API\appsettings.json`
@@ -187,7 +187,7 @@ The connection line must show `localhost\\SQLEXPRESS`  with two backslashes.
 
 ---
 
-Start the Backend (Window 1)
+## Start the Backend (Window 1)
 
 Open File Explorer -> go into  `C:\Projects\TaskFlow\TaskFlow.API` 
 Click the address bar, type  `cmd` , press Enter.
@@ -223,7 +223,7 @@ Go to:
 
 ---
 
-Start the Frontend (Window 2)
+## Start the Frontend (Window 2)
 
 Open a second, new window. 
 Easiest way:
@@ -250,7 +250,7 @@ Espected: a Login page.
 
 ---
 
-Use the App
+## Use the App
 
 
 Create an Account
@@ -325,7 +325,7 @@ Each person only sees their own projects.
 
 ---
 
-Stop it and Start it again another day
+## Stop it and Start it again another day
 
 
 To Stop:
@@ -354,7 +354,7 @@ Log in again.
 
 ---
 
-Look inside the database (optional)
+## Look inside the database (optional)
 
 1. Open SSMS. 
 In the connection window:
@@ -388,7 +388,7 @@ It is shown as a long scrambled text (a "hash"). That is intentional and correct
 
 ---
 
-Run the Checks (Tests) (Optional)
+## Run the Checks (Tests) (Optional)
 
 1. 
 Website tests (needs Google Chrome installed):
@@ -403,7 +403,7 @@ Press Ctrl+C to stop.
 
 ---
 
-Start over with an empty Database
+## Start over with an empty Database
 
 WARNING: this DELETES every user, project and task.
 
@@ -423,7 +423,7 @@ and start it again.
 
 ---
 
-Safety notes
+## Safety notes
 
 1. This app is for use on your own computer (localhost). 
 
@@ -439,7 +439,7 @@ Do not run "npm audit fix --force".
 
 ---
 
-Every command in one place
+## Every command in one place
 
 One time install checks
 `dotnet --list-sdks`                       -> a line starting with 8.
