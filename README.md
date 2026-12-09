@@ -49,28 +49,68 @@ After that, starting the app takes 2 minutes.
 ## What TaskFlow is made of
 ```
 TaskFlow/
-├── TaskFlow.API/                  # Backend — C# / .NET 8 (ASP.NET Core Web API)
-│   ├── Controllers/               # API endpoints (HTTP routes)
-│   ├── Services/                  # Business logic and application services
-│   ├── Models/                    # Domain entities
-│   ├── DTOs/                      # Data Transfer Objects (request/response shapes)
-│   ├── Data/                      # Database context & configuration (EF Core)
-│   ├── Migrations/                # Database schema migrations
-│   ├── Program.cs                 # Application entry point & DI setup
-│   └── appsettings.json           # Configuration (connection strings, JWT keys)
+├── TaskFlow.API/                            # Backend — ASP.NET Core Web API (.NET 8)
+│   ├── Controllers/
+│   │   ├── AuthController.cs                #   /api/auth — register, login
+│   │   ├── ProjectsController.cs            #   /api/projects — CRUD
+│   │   └── TasksController.cs               #   /api/tasks — CRUD
+│   ├── Services/
+│   │   ├── AuthService.cs                   #   Authentication logic
+│   │   ├── IProjectService.cs               #   Project service interface
+│   │   ├── ProjectService.cs                #   Project business logic
+│   │   ├── ITaskService.cs                  #   Task service interface
+│   │   └── TaskService.cs                   #   Task business logic
+│   ├── Models/
+│   │   ├── BaseEntity.cs                    #   Shared base (Id, timestamps)
+│   │   ├── Project.cs                       #   Project entity
+│   │   ├── TaskItem.cs                      #   Task entity
+│   │   └── User.cs                          #   User entity
+│   ├── DTOs/
+│   │   ├── AuthDTOs.cs                      #   Register/Login request & response
+│   │   ├── ProjectDTOs.cs                   #   Project request/response shapes
+│   │   └── TaskDTOs.cs                      #   Task request/response shapes
+│   ├── Data/
+│   │   └── AppDbContext.cs                  #   EF Core DbContext
+│   ├── Migrations/                          #   EF Core schema migrations
+│   ├── Properties/
+│   │   └── launchSettings.json              #   Dev server profiles
+│   ├── Program.cs                           #   Entry point, DI, middleware pipeline
+│   ├── appsettings.json                     #   Base configuration
+│   ├── appsettings.Development.json         #   Dev-specific overrides
+│   ├── appsettings.Example.json             #   Template for new environments
+│   └── TaskFlow.API.csproj
 │
-└── taskflow-client/               # Frontend — Angular 17 (TypeScript)
+└── taskflow-client/                         # Frontend — Angular 17 SPA
     ├── src/
-    │   └── app/
-    │       ├── pages/             # Route-level components:
-    │       │   ├── login/
-    │       │   ├── register/
-    │       │   ├── dashboard/
-    │       │   └── project-detail/
-    │       └── core/              # Shared infrastructure:
-    │           ├── api/           #   HTTP client / API service
-    │           └── auth/          #   Auth guard, token storage, interceptors
-    └── package.json               # Frontend dependencies & scripts   
+    │   ├── app/
+    │   │   ├── core/
+    │   │   │   ├── guards/                  #   AuthGuard (route protection)
+    │   │   │   ├── interceptors/            #   AuthInterceptor (JWT header)
+    │   │   │   ├── models/                  #   TypeScript interfaces (API contracts)
+    │   │   │   ├── services/                #   ApiService, AuthService, etc.
+    │   │   │   └── utils/                   #   Helpers (token parse, date format…)
+    │   │   ├── pages/
+    │   │   │   ├── login/                   #   /login
+    │   │   │   ├── register/                #   /register
+    │   │   │   ├── dashboard/               #   /dashboard
+    │   │   │   └── project-detail/          #   /projects/:id
+    │   │   ├── app.component.ts
+    │   │   ├── app.component.html
+    │   │   ├── app.component.css
+    │   │   ├── app.config.ts                #   provideRouter, provideHttpClient
+    │   │   └── app.routes.ts                #   Route definitions + guards
+    │   ├── assets/
+    │   │   └── favicon.ico
+    │   ├── index.html
+    │   ├── main.ts
+    │   ├── styles.css
+    │   └── test.ts
+    ├── angular.json
+    ├── karma.conf.js
+    ├── package.json
+    ├── package-lock.json
+    ├── tsconfig.json
+    └── tsconfig.spec.json    
 ```
 
 The three parts
