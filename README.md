@@ -73,7 +73,7 @@ TaskFlow/
     └── package.json               # Frontend dependencies & scripts   
 ```
 
-The three parts and how they talk:
+The three parts
 ```
   The browser (website on localhost:4200)
   
