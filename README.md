@@ -49,11 +49,11 @@ After that, starting the app takes 2 minutes.
 ## What TaskFlow is made of
 ```
 TaskFlow/
-├── TaskFlow.API/                            # Backend — ASP.NET Core Web API (.NET 8)
+├── TaskFlow.API/                            # Backend ASP.NET Core Web API (.NET 8)
 │   ├── Controllers/
-│   │   ├── AuthController.cs                #   /api/auth — register, login
-│   │   ├── ProjectsController.cs            #   /api/projects — CRUD
-│   │   └── TasksController.cs               #   /api/tasks — CRUD
+│   │   ├── AuthController.cs                #   /api/auth    register, login
+│   │   ├── ProjectsController.cs            #   /api/projects    CRUD
+│   │   └── TasksController.cs               #   /api/tasks    CRUD
 │   ├── Services/
 │   │   ├── AuthService.cs                   #   Authentication logic
 │   │   ├── IProjectService.cs               #   Project service interface
@@ -80,7 +80,7 @@ TaskFlow/
 │   ├── appsettings.Example.json             #   Template for new environments
 │   └── TaskFlow.API.csproj
 │
-└── taskflow-client/                         # Frontend — Angular 17 SPA
+└── taskflow-client/                         # Frontend    Angular 17
     ├── src/
     │   ├── app/
     │   │   ├── core/
