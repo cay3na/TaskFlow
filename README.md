@@ -16,7 +16,7 @@ Each project has tasks.
 
 Tasks have 3 states: Todo, InProgress, Done.
 
-
+---
 
 TaskFlow
 A small task management website: 
@@ -26,6 +26,7 @@ Time needed the first time: about 1 to 2 hours
 (most of it is waiting for downloads and installs). 
 After that, starting the app takes 2 minutes.
 
+---
 
 Contents
 
@@ -43,6 +44,7 @@ Start over with an empty database
 Safety notes
 Every command in one place
 
+---
 
 What TaskFlow is made of
 ```
@@ -73,7 +75,7 @@ The three parts and how they talk:
 What you can do in the app: 
 register, log in, create projects, add tasks, move tasks between To Do / In Progress / Done, edit a project's name and description, edit a task's title and description, delete things, and see "Last updated" times.
 
-
+---
 
 Install the Programs
 
@@ -139,7 +141,7 @@ SSMS is a window where you can SEE the tables and rows in the database.
 You do not need it to run TaskFlow.
 Download: `https://aka.ms/ssmsfullsetup`
 
-
+---
 
 Put the project in the right place
 
@@ -152,7 +154,7 @@ Copy the whole TaskFlow folder into it:
 Check: open the folder `C:\Projects\TaskFlow` in File Explorer. 
 You must see exactly two folders:  `TaskFlow.API`  and  `taskflow-client` .
 
-
+---
 
 Tell the Project where the Database is
 
@@ -183,7 +185,7 @@ Close Notepad.
 Check: open the file again. 
 The connection line must show `localhost\\SQLEXPRESS`  with two backslashes.
 
-
+---
 
 Start the Backend (Window 1)
 
@@ -219,7 +221,7 @@ Optional check in the browser.
 Go to:
 `https://localhost:7001/swagger`
 
-
+---
 
 Start the Frontend (Window 2)
 
@@ -246,7 +248,7 @@ Open the browser and go to:
 `http://localhost:4200`
 Espected: a Login page.
 
-
+---
 
 Use the App
 
@@ -321,7 +323,7 @@ The database stores the time in UTC (world time).
 Your Data is Private
 Each person only sees their own projects.
 
-
+---
 
 Stop it and Start it again another day
 
@@ -350,7 +352,7 @@ and wait for `"Local: http://localhost:4200/"`.
 If logged out: that is normal after 24 hours. 
 Log in again.
 
-
+---
 
 Look inside the database (optional)
 
@@ -384,7 +386,7 @@ It is shown as a long scrambled text (a "hash"). That is intentional and correct
 
 7. Do not edit rows by hand while the app is running.
 
-
+---
 
 Run the Checks (Tests) (Optional)
 
@@ -399,7 +401,7 @@ TOTAL: ... SUCCESS
 What matters: it says SUCCESS and no FAILED.)
 Press Ctrl+C to stop.
 
-
+---
 
 Start over with an empty Database
 
@@ -419,7 +421,7 @@ stop the backend, then in TaskFlow.API type
 `dotnet ef database update`
 and start it again.
 
-
+---
 
 Safety notes
 
@@ -435,7 +437,7 @@ Do not run "npm audit fix --force".
 
 5. .NET 8 reached end of support on 10 November 2026.
 
-
+---
 
 Every command in one place
 
