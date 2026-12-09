@@ -30,19 +30,19 @@ After that, starting the app takes 2 minutes.
 
 ## Table of Contents
 
-[What TaskFlow is made of]
-[Install the Programs]
-[Put the project in the right place]
-[Tell the Project where the Database is]
-[Start the Backend (Window 1)]
-[Start the Frontend (Window 2)]
-[Use the App]
-[Stop it and Start it again another day]
-[Look inside the database (optional)]
-[Run the Checks (Tests) (Optional)]
-[Start over with an empty Database]
-[Safety notes]
-[Every command in one place]
+1. [What TaskFlow is made of]
+2. [Install the Programs]
+3. [Put the project in the right place]
+4. [Tell the Project where the Database is]
+5. [Start the Backend (Window 1)]
+6. [Start the Frontend (Window 2)]
+7. [Use the App]
+8. [Stop it and Start it again another day]
+9. [Look inside the database (optional)]
+10. [Run the Checks (Tests) (Optional)]
+11. [Start over with an empty Database]
+12. [Safety notes]
+13. [Every command in one place]
 
 ---
 
