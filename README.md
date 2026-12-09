@@ -48,19 +48,29 @@ After that, starting the app takes 2 minutes.
 
 ## What TaskFlow is made of
 ```
-  TaskFlow\                       <- the main folder
-    TaskFlow.API\                 <- BACKEND, C# and .NET 8
-      Controllers\                   the doors of the API (web addresses)
-      Services\                      the work it does
-      Models\ and DTOs\              the shape of the data
-      Data\                          the connection to the database
-      Migrations\                    instructions that create the database tables
-      Program.cs                     where the program starts
-      appsettings.json               settings (database address, secret key)
-    taskflow-client\              <- FRONTEND (website), Angular 17
-      src\app\pages\                 the pages: login, register, dashboard, project detail
-      src\app\core\                  shared code (talking to the API, login protection)
-      package.json                   list of pieces the website needs
+TaskFlow/
+├── TaskFlow.API/                  # Backend — C# / .NET 8 (ASP.NET Core Web API)
+│   ├── Controllers/               # API endpoints (HTTP routes)
+│   ├── Services/                  # Business logic and application services
+│   ├── Models/                    # Domain entities
+│   ├── DTOs/                      # Data Transfer Objects (request/response shapes)
+│   ├── Data/                      # Database context & configuration (EF Core)
+│   ├── Migrations/                # Database schema migrations
+│   ├── Program.cs                 # Application entry point & DI setup
+│   └── appsettings.json           # Configuration (connection strings, JWT keys)
+│
+└── taskflow-client/               # Frontend — Angular 17 (TypeScript)
+    ├── src/
+    │   └── app/
+    │       ├── pages/             # Route-level components:
+    │       │   ├── login/
+    │       │   ├── register/
+    │       │   ├── dashboard/
+    │       │   └── project-detail/
+    │       └── core/              # Shared infrastructure:
+    │           ├── api/           #   HTTP client / API service
+    │           └── auth/          #   Auth guard, token storage, interceptors
+    └── package.json               # Frontend dependencies & scripts   
 ```
 
 The three parts and how they talk:
